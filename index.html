@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سایت در حال توسعه است</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#4b6cb7);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    overflow:hidden;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    text-align:center;
+    color:#fff;
+    padding:50px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    box-shadow:0 10px 40px rgba(0,0,0,.3);
+    animation:fade 1.5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.icon{
+    font-size:90px;
+    animation:rotate 4s linear infinite;
+}
+
+@keyframes rotate{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+h1{
+    margin-top:20px;
+    font-size:42px;
+}
+
+p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ddd;
+}
+
+.loader{
+    width:220px;
+    height:8px;
+    background:rgba(255,255,255,.2);
+    border-radius:10px;
+    margin:35px auto;
+    overflow:hidden;
+}
+
+.loader span{
+    display:block;
+    height:100%;
+    width:40%;
+    background:#00ffd5;
+    border-radius:10px;
+    animation:loading 2s infinite;
+}
+
+@keyframes loading{
+    0%{transform:translateX(-120%);}
+    100%{transform:translateX(350%);}
+}
+
+small{
+    color:#ccc;
+    letter-spacing:2px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="icon">🚧</div>
+
+    <h1>سایت در حال توسعه است</h1>
+
+    <p>
+        به‌زودی با امکانات جدید و طراحی بهتر بازخواهیم گشت.
+    </p>
+
+    <div class="loader">
+        <span></span>
+    </div>
+
+    <small>This Site Is Under Development</small>
+</div>
+
+</body>
+</html>
